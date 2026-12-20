@@ -16,7 +16,9 @@ Frontend &nbsp;→&nbsp; `JavaScript` `TypeScript` `React` `Next.js` `Angular` `
 Data & DevOps &nbsp;→&nbsp; `SQL` `PostgreSQL` `MySQL` `Docker`
 
 **Off the clock**<br>
-Writing a fantasy novel, *Luna* · Planning a Ryzen 7 9800X3D build · Trap on repeat (Travis Scott, Ryu The Runner)
+Writing a fantasy novel, *Luna*.<br>
+Planning a Ryzen 7 9800X3D build.<br>
+Trap on repeat (Travis Scott, Ryu The Runner).
 
 ---
 
